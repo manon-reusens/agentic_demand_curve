@@ -1,0 +1,7 @@
+initial_price: 20
+initial_price_range: [10,50]
+price_max: 50
+quant:
+  - 20
+quant_range: [10,30]
+base_quant: 30
